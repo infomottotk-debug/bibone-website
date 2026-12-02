@@ -17,3 +17,45 @@
   .hero__logo { font-size: 3.2rem; }
   .hero__tagline { font-size: 1.8rem; }
 }
+
+/* こんな悩みに */
+.worries {
+  display: grid;
+  gap: var(--space-md);
+  max-width: 40em;
+  margin: 0 auto;
+}
+.worry {
+  border: 1px solid var(--color-sub);
+  border-radius: var(--border-radius);
+  padding: var(--space-md) var(--space-sm);
+}
+.worry__title {
+  font-family: var(--font-jp-heading);
+  font-size: 1.15rem;
+  margin-bottom: var(--space-xs);
+}
+.worry__answer {
+  font-family: var(--font-jp-heading);
+  font-weight: 700;
+  color: var(--color-accent);
+  margin-bottom: var(--space-sm);
+}
+.worry__why,
+.worry__how {
+  font-size: 0.95rem;
+  margin-bottom: var(--space-xs);
+}
+.worry__tag {
+  display: block;
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  color: var(--color-muted);
+}
+.worry__link {
+  margin: var(--space-sm) 0 0;
+  font-size: 0.9rem;
+}
+.worry__link a {
+  border-bottom: 1px solid var(--color-sub);
+}
