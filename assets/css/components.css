@@ -332,3 +332,24 @@ section + section { border-top: 1px solid var(--color-bg-raised); }
 .photo--portrait {
   max-width: 420px;
 }
+
+/* C案「森と真鍮」の仕上げ */
+.logo,
+.site-footer__logo {
+  letter-spacing: 0.12em;
+}
+.logo__dot {
+  color: var(--color-point);
+}
+.section-heading__label {
+  color: var(--color-point);
+}
+.btn--outline {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+.btn--outline:hover {
+  background-color: var(--color-accent);
+  border-color: var(--color-accent);
+  color: var(--color-bg);
+}

@@ -92,3 +92,14 @@
   font-family: var(--font-jp-heading);
   font-size: 1.15rem;
 }
+
+/* C案:ファーストビューは淡い緑の面、悩みカードは上に緑の線 */
+.hero {
+  background-color: var(--color-bg-raised);
+}
+.hero__logo {
+  letter-spacing: 0.12em;
+}
+.worry {
+  border-top: 3px solid var(--color-accent);
+}

@@ -1,28 +1,27 @@
 :root {
   /*
-   * BI.BONE の配色・フォントは未定。
-   * 仮の無彩色(白・黒・グレー)だけを置いている。
-   * デザインが決まったら、このファイルの値だけを差し替える。
-   * SOLE. の配色(コーラル #D85A30 など)はコピーしていない。
+   * BI.BONE の配色・フォント。差し替えるときは、このファイルの値だけを変える。
+   * SOLE. の配色(コーラル #D85A30)・フォントとは被らないようにしている。
    */
 
-  /* Colors(仮) */
-  --color-bg: #FFFFFF;
-  --color-ink: #1A1A1A;
-  --color-accent: #1A1A1A;       /* 仮。ブランドカラー決定後に差し替え */
-  --color-accent-hover: #444444; /* 仮 */
-  --color-sub: #CCCCCC;
-  --color-muted: #777777;
-  --color-bg-raised: #F4F4F4;
+  /* Colors(C案「森と真鍮」2026-12 決定) */
+  --color-bg: #FBFAF7;           /* オフホワイト */
+  --color-ink: #1F2A24;          /* 本文 */
+  --color-accent: #2F5D4A;       /* 深い緑:ボタン・強調 */
+  --color-accent-hover: #244838;
+  --color-point: #B08D57;        /* 真鍮:ロゴの「.」・ラベル */
+  --color-sub: #D5DDD6;          /* 罫線 */
+  --color-muted: #6F7B73;        /* 注記 */
+  --color-bg-raised: #EEF2EC;    /* 淡い緑:ファーストビュー・面 */
 
   /* 【要確認】マーカー */
   --color-todo-bg: #FFF3A3;
   --color-todo-ink: #5A4A00;
 
-  /* Fonts(仮:Webフォントは読み込まず、端末の標準フォント) */
-  --font-en-heading: Georgia, 'Times New Roman', serif;
-  --font-jp-heading: 'Hiragino Mincho ProN', 'Yu Mincho', serif;
-  --font-body: -apple-system, BlinkMacSystemFont, 'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', sans-serif;
+  /* Fonts(Google Fonts。各HTMLの<head>で読み込む) */
+  --font-en-heading: 'Josefin Sans', 'Helvetica Neue', Arial, sans-serif;
+  --font-jp-heading: 'Noto Serif JP', 'Hiragino Mincho ProN', 'Yu Mincho', serif;
+  --font-body: 'Noto Sans JP', -apple-system, BlinkMacSystemFont, 'Hiragino Sans', 'Yu Gothic', sans-serif;
 
   /* Spacing scale(SOLE. と同じ) */
   --space-xs: 0.5rem;
