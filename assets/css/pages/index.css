@@ -17,3 +17,78 @@
   .hero__logo { font-size: 3.2rem; }
   .hero__tagline { font-size: 1.8rem; }
 }
+
+/* こんな悩みに */
+.worries {
+  display: grid;
+  gap: var(--space-md);
+  max-width: 40em;
+  margin: 0 auto;
+}
+.worry {
+  border: 1px solid var(--color-sub);
+  border-radius: var(--border-radius);
+  padding: var(--space-md) var(--space-sm);
+}
+.worry__title {
+  font-family: var(--font-jp-heading);
+  font-size: 1.15rem;
+  margin-bottom: var(--space-xs);
+}
+.worry__answer {
+  font-family: var(--font-jp-heading);
+  font-weight: 700;
+  color: var(--color-accent);
+  margin-bottom: var(--space-sm);
+}
+.worry__why,
+.worry__how {
+  font-size: 0.95rem;
+  margin-bottom: var(--space-xs);
+}
+.worry__tag {
+  display: block;
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  color: var(--color-muted);
+}
+.worry__link {
+  margin: var(--space-sm) 0 0;
+  font-size: 0.9rem;
+}
+.worry__link a {
+  border-bottom: 1px solid var(--color-sub);
+}
+
+/* ファーストビューの問いかけ */
+.hero__question {
+  font-family: var(--font-jp-heading);
+  font-size: 1.05rem;
+  line-height: 1.9;
+}
+
+/* お客様の声 */
+.voices {
+  display: grid;
+  gap: var(--space-sm);
+  max-width: 40em;
+}
+.voice {
+  background-color: var(--color-bg-raised);
+  border-radius: var(--border-radius);
+  padding: var(--space-md) var(--space-sm);
+}
+.voice__text {
+  margin-bottom: var(--space-xs);
+}
+.voice__meta {
+  font-size: 0.8rem;
+  color: var(--color-muted);
+  margin-bottom: 0;
+}
+
+/* プロフィール */
+.profile__name {
+  font-family: var(--font-jp-heading);
+  font-size: 1.15rem;
+}

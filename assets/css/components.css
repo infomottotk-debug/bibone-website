@@ -287,3 +287,48 @@ section + section { border-top: 1px solid var(--color-bg-raised); }
 .data-table thead ~ tbody td {
   white-space: nowrap;
 }
+
+/* 本文(複数段落) */
+.prose {
+  max-width: 36em;
+}
+
+.prose p {
+  margin-bottom: 1.2em;
+}
+
+/* ボタンを2つ並べる(予約:Google と LINE) */
+.cta--pair {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-sm);
+}
+
+/* 写真 */
+.photo {
+  margin: var(--space-md) 0;
+}
+.photo img {
+  width: 100%;
+  height: auto;
+  border-radius: var(--border-radius);
+}
+.photo figcaption {
+  font-size: 0.75rem;
+  color: var(--color-muted);
+  margin-top: var(--space-xs);
+}
+.photo--profile {
+  max-width: 280px;
+}
+.ba-list {
+  display: grid;
+  gap: var(--space-sm);
+}
+@media (min-width: 768px) {
+  .ba-list { grid-template-columns: repeat(2, 1fr); }
+}
+.photo--portrait {
+  max-width: 420px;
+}

@@ -1,1 +1,19 @@
-/* menu.html 固有のスタイル(今は共通部品だけで足りている) */
+/* コースの説明 */
+.course-list {
+  max-width: 40em;
+  margin: var(--space-md) 0 0;
+}
+.course-list dt {
+  font-family: var(--font-jp-heading);
+  font-weight: 700;
+  margin-top: var(--space-sm);
+}
+.course-list dd {
+  margin: var(--space-xs) 0 0;
+}
+
+/* ランニングセミナー */
+.running__lead {
+  font-family: var(--font-jp-heading);
+  font-size: 1.15rem;
+}
