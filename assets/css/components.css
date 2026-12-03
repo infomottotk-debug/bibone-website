@@ -287,3 +287,20 @@ section + section { border-top: 1px solid var(--color-bg-raised); }
 .data-table thead ~ tbody td {
   white-space: nowrap;
 }
+
+/* 本文(複数段落) */
+.prose {
+  max-width: 36em;
+}
+
+.prose p {
+  margin-bottom: 1.2em;
+}
+
+/* ボタンを2つ並べる(予約:Google と LINE) */
+.cta--pair {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-sm);
+}
