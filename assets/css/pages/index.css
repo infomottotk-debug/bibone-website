@@ -103,3 +103,14 @@
 .worry {
   border-top: 3px solid var(--color-accent);
 }
+
+/* 悩みカードのイラスト(どこを見るかの図) */
+.worry__illust {
+  display: block;
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  margin: 0 auto var(--space-sm);
+  background-color: var(--color-bg-raised);
+  border-radius: var(--border-radius);
+}
