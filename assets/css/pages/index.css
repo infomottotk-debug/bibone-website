@@ -105,12 +105,22 @@
 }
 
 /* 悩みカードのイラスト(どこを見るかの図) */
+.worry__figure {
+  margin: 0 0 var(--space-sm);
+}
 .worry__illust {
   display: block;
   width: 100%;
-  max-width: 300px;
   height: auto;
-  margin: 0 auto var(--space-sm);
   background-color: var(--color-bg-raised);
   border-radius: var(--border-radius);
+}
+.worry__figure figcaption {
+  font-size: 0.75rem;
+  color: var(--color-muted);
+  margin-top: 0.4em;
+}
+.worry__explain {
+  font-size: 0.95rem;
+  margin-bottom: var(--space-xs);
 }
