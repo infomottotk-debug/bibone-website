@@ -12,6 +12,7 @@ body {
   color: var(--color-ink);
   font-family: var(--font-body);
   font-weight: 400;
+  font-size: 1.0625rem; /* 17px。スマホで読みやすくするため少し大きく */
   line-height: 1.9;
   letter-spacing: 0.02em;
   -webkit-font-smoothing: antialiased;

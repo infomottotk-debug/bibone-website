@@ -17,3 +17,16 @@
   font-family: var(--font-jp-heading);
   font-size: 1.15rem;
 }
+
+/* メニューページだけ、セクションの間隔を詰める */
+main section {
+  padding: var(--space-md) 0 var(--space-lg);
+}
+main section + section {
+  border-top: 1px solid var(--color-sub);
+}
+@media (min-width: 768px) {
+  main section {
+    padding: var(--space-lg) 0;
+  }
+}
