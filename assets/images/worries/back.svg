@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="25 4 380 252" role="img" aria-labelledby="t d">
+  <title id="t">姿勢の違いの解説図:肩と骨盤が傾いた後ろ姿と、左右がそろった後ろ姿</title>
+  <desc id="d">後ろから見た立ち姿の線画を2つ並べた図。左は肩の高さと骨盤が左右で傾き、肩甲骨が開いている。右は肩と骨盤が水平で、肩甲骨が寄っている。肩甲骨を緑で、肩と骨盤のラインを真鍮色の点線で示している。</desc>
+  <style>
+    .ink{fill:none;stroke:#1F2A24;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+    .soft{fill:none;stroke:#9AA69E;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round}
+    .cloth{fill:none;stroke:#9AA69E;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+    .guide{fill:none;stroke:#B08D57;stroke-width:1;stroke-dasharray:3 4}
+    .bone{fill:#9AA69E} .focus{fill:#2F5D4A} .halo{fill:#2F5D4A;opacity:.10}
+    .label{font-family:'Noto Sans JP',sans-serif;font-size:13px;fill:#1F2A24;letter-spacing:.04em}
+  </style>
+  <path d="M215 20 V230" stroke="#D5DDD6" stroke-width="1"/>
+  <g>
+    <path class="soft" d="M40 222 H170"/>
+    <path class="guide" d="M105 14 V222"/>
+    <circle class="ink" cx="109.8" cy="38" r="15"/>
+    <circle class="ink" cx="109.8" cy="22" r="5"/>
+    <path class="ink" d="M103.8 52.0 C101.3 54.5 94.5 63.0 89.0 67.0 C83.5 71.0 74.0 74.5 71.0 76.0"/>
+    <path class="ink" d="M115.8 52.0 C116.7 53.5 117.1 59.0 121.0 61.0 C124.9 63.0 136.0 63.5 139.0 64.0"/>
+    <path class="ink" d="M71.0 76.0 C71.7 80.0 73.3 91.9 75.0 100.0 C76.7 108.1 80.0 120.3 81.0 124.4"/>
+    <path class="ink" d="M139.0 64.0 C138.3 70.0 136.7 88.7 135.0 100.0 C133.3 111.3 130.0 126.3 129.0 131.6"/>
+    <path class="ink" d="M71.0 76.0 C70.0 80.0 65.7 91.0 65.0 100.0 C64.3 109.0 66.7 125.0 67.0 130.0"/>
+    <path class="ink" d="M139.0 64.0 C140.0 70.0 144.3 89.0 145.0 100.0 C145.7 111.0 143.3 125.0 143.0 130.0"/>
+    <path class="ink" d="M81.0 124.4 L89.0 175 L93.0 214"/>
+    <path class="ink" d="M101.0 138 L99.0 175 L100.0 214"/>
+    <path class="ink" d="M129.0 131.6 L121.0 175 L117.0 214"/>
+    <path class="ink" d="M109.0 138 L111.0 175 L110.0 214"/>
+    <path d="M71.0 76.0 L139.0 64.0" stroke="#B08D57" stroke-width="1.2" stroke-dasharray="2 3"/>
+    <path d="M81.0 124.4 L129.0 131.6" stroke="#B08D57" stroke-width="1.2" stroke-dasharray="2 3"/>
+    <ellipse class="halo" cx="105" cy="88" rx="36" ry="22"/>
+    <path d="M87.0 77.6 L77.0 79.6 L85.0 101.6 Z" fill="none" stroke="#2F5D4A" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="M123.0 70.4 L133.0 72.4 L125.0 94.4 Z" fill="none" stroke="#2F5D4A" stroke-width="1.5" stroke-linejoin="round"/>
+    <circle class="bone" cx="109.8" cy="54.0" r="2.2"/>
+    <circle class="bone" cx="109.5" cy="57.5" r="2.2"/>
+    <circle class="bone" cx="109.1" cy="62.4" r="2.2"/>
+    <circle class="bone" cx="108.6" cy="68.1" r="2.2"/>
+    <circle class="bone" cx="108.1" cy="74.4" r="2.2"/>
+    <circle class="bone" cx="107.6" cy="80.8" r="2.2"/>
+    <circle class="bone" cx="107.0" cy="87.1" r="2.2"/>
+    <circle class="bone" cx="106.6" cy="93.0" r="2.2"/>
+    <circle class="bone" cx="106.0" cy="99.4" r="2.2"/>
+    <circle class="bone" cx="105.5" cy="106.2" r="2.2"/>
+    <circle class="bone" cx="105.0" cy="112.9" r="2.2"/>
+    <circle class="bone" cx="104.5" cy="119.0" r="2.2"/>
+    <circle class="bone" cx="104.1" cy="124.2" r="2.2"/>
+    <circle class="bone" cx="103.8" cy="128.0" r="2.2"/>
+    <circle cx="81.0" cy="124.4" r="3.6" fill="#B08D57"/>
+    <circle cx="129.0" cy="131.6" r="3.6" fill="#B08D57"/>
+    <text class="label" x="105" y="246" text-anchor="middle">肩と骨盤が傾いた姿勢</text>
+  </g>
+  <g>
+    <path class="soft" d="M230 222 H360"/>
+    <path class="guide" d="M295 14 V222"/>
+    <circle class="ink" cx="295.0" cy="38" r="15"/>
+    <circle class="ink" cx="295.0" cy="22" r="5"/>
+    <path class="ink" d="M289.0 52.0 C287.3 54.0 283.7 61.0 279.0 64.0 C274.3 67.0 264.0 69.0 261.0 70.0"/>
+    <path class="ink" d="M301.0 52.0 C302.7 54.0 306.3 61.0 311.0 64.0 C315.7 67.0 326.0 69.0 329.0 70.0"/>
+    <path class="ink" d="M261.0 70.0 C261.7 75.0 263.3 90.3 265.0 100.0 C266.7 109.7 270.0 123.3 271.0 128.0"/>
+    <path class="ink" d="M329.0 70.0 C328.3 75.0 326.7 90.3 325.0 100.0 C323.3 109.7 320.0 123.3 319.0 128.0"/>
+    <path class="ink" d="M261.0 70.0 C260.0 75.0 255.7 90.0 255.0 100.0 C254.3 110.0 256.7 125.0 257.0 130.0"/>
+    <path class="ink" d="M329.0 70.0 C330.0 75.0 334.3 90.0 335.0 100.0 C335.7 110.0 333.3 125.0 333.0 130.0"/>
+    <path class="ink" d="M271.0 128.0 L279.0 175 L283.0 214"/>
+    <path class="ink" d="M291.0 138 L289.0 175 L290.0 214"/>
+    <path class="ink" d="M319.0 128.0 L311.0 175 L307.0 214"/>
+    <path class="ink" d="M299.0 138 L301.0 175 L300.0 214"/>
+    <path d="M261.0 70.0 L329.0 70.0" stroke="#B08D57" stroke-width="1.2" stroke-dasharray="2 3"/>
+    <path d="M271.0 128.0 L319.0 128.0" stroke="#B08D57" stroke-width="1.2" stroke-dasharray="2 3"/>
+    <ellipse class="halo" cx="295" cy="88" rx="30" ry="22"/>
+    <path d="M283.0 74.0 L273.0 76.0 L281.0 98.0 Z" fill="none" stroke="#2F5D4A" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="M307.0 74.0 L317.0 76.0 L309.0 98.0 Z" fill="none" stroke="#2F5D4A" stroke-width="1.5" stroke-linejoin="round"/>
+    <circle class="bone" cx="295.0" cy="54.0" r="2.2"/>
+    <circle class="bone" cx="295.0" cy="57.5" r="2.2"/>
+    <circle class="bone" cx="295.0" cy="62.4" r="2.2"/>
+    <circle class="bone" cx="295.0" cy="68.1" r="2.2"/>
+    <circle class="bone" cx="295.0" cy="74.4" r="2.2"/>
+    <circle class="bone" cx="295.0" cy="80.8" r="2.2"/>
+    <circle class="bone" cx="295.0" cy="87.1" r="2.2"/>
+    <circle class="bone" cx="295.0" cy="93.0" r="2.2"/>
+    <circle class="bone" cx="295.0" cy="99.4" r="2.2"/>
+    <circle class="bone" cx="295.0" cy="106.2" r="2.2"/>
+    <circle class="bone" cx="295.0" cy="112.9" r="2.2"/>
+    <circle class="bone" cx="295.0" cy="119.0" r="2.2"/>
+    <circle class="bone" cx="295.0" cy="124.2" r="2.2"/>
+    <circle class="bone" cx="295.0" cy="128.0" r="2.2"/>
+    <circle cx="271.0" cy="128.0" r="3.6" fill="#B08D57"/>
+    <circle cx="319.0" cy="128.0" r="3.6" fill="#B08D57"/>
+    <text class="label" x="295" y="246" text-anchor="middle">左右がそろった姿勢</text>
+  </g>
+</svg>
