@@ -11,7 +11,7 @@
   --color-accent-hover: #244838;
   --color-point: #B08D57;        /* 真鍮:ロゴの「.」・ラベル */
   --color-sub: #D5DDD6;          /* 罫線 */
-  --color-muted: #6F7B73;        /* 注記 */
+  --color-muted: #56625B;        /* 注記(2026-12 コントラストを少し強めた。元 #6F7B73) */
   --color-bg-raised: #EEF2EC;    /* 淡い緑:ファーストビュー・面 */
 
   /* 【要確認】マーカー */

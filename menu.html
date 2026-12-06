@@ -28,6 +28,7 @@
 <header class="site-header">
   <div class="container site-header__inner">
     <a href="index.html" class="logo">BI<span class="logo__dot">.</span>BONE</a>
+    <a href="https://calendar.app.google/B5n1PvJen4uYcSFs9" class="header-reserve" target="_blank" rel="noopener noreferrer">ご予約</a>
     <button class="nav-toggle" aria-label="メニューを開く" aria-expanded="false" aria-controls="site-nav">
       <span></span><span></span><span></span>
     </button>
@@ -51,7 +52,8 @@
         <span class="section-heading__label">MENU</span>
         <h2 class="section-heading__title">メニュー・料金</h2>
       </div>
-      <table class="data-table">
+      <p class="cta cta--top"><a href="https://calendar.app.google/B5n1PvJen4uYcSFs9" class="btn btn--primary" target="_blank" rel="noopener noreferrer">ご予約はこちら</a></p>
+      <table class="data-table price-table">
         <caption>コース</caption>
         <thead><tr><th scope="col">コース</th><th scope="col">時間</th><th scope="col">料金</th></tr></thead>
         <tbody>
@@ -60,7 +62,7 @@
           <tr><th scope="row">全身骨格矯正+パーフェクト小顔矯正</th><td>90分</td><td class="num">¥15,400</td></tr>
         </tbody>
       </table>
-      <table class="data-table">
+      <table class="data-table price-table">
         <caption>初めての方</caption>
         <thead><tr><th scope="col">コース</th><th scope="col">時間</th><th scope="col">料金</th></tr></thead>
         <tbody>
@@ -91,7 +93,7 @@
       </div>
       <p>全身骨格矯正コースに、オプションを追加できます。</p>
       <table class="data-table">
-        <caption>オプション</caption>
+        <caption class="visually-hidden">オプション</caption>
         <tbody>
           <tr><th scope="row">小顔</th><td class="num">¥3,300</td></tr>
           <tr><th scope="row">足つぼ</th><td class="num">¥3,300</td></tr>
@@ -100,19 +102,21 @@
       <p class="note">料金はすべて税込です。顔まわりをじっくり整えたい方は、独立したコースの「パーフェクト小顔矯正」(45分 ¥8,800)もお選びいただけます。</p>
     </div>
   </section>
+  <!-- 回数券の表示/非表示:非表示にするときは、次の行を <section id="tickets" hidden> にする(戻すときは hidden を消す) -->
   <section id="tickets">
     <div class="container">
       <div class="section-heading">
         <span class="section-heading__label">TICKET</span>
         <h2 class="section-heading__title">回数券</h2>
       </div>
-      <table class="data-table">
-        <caption>回数券</caption>
-        <thead><tr><th scope="col">コース</th><th scope="col">券種</th><th scope="col">料金</th></tr></thead>
+      <table class="data-table ticket-table">
+        <caption class="visually-hidden">回数券</caption>
         <tbody>
-          <tr><th scope="row" rowspan="2">全身骨格矯正コース</th><td>5回券</td><td class="num">¥44,000<br><span class="note">通常 ¥49,500</span></td></tr>
+          <tr class="price-table__group"><th scope="colgroup" colspan="2">全身骨格矯正コース</th></tr>
+          <tr><td>5回券</td><td class="num">¥44,000<br><span class="note">通常 ¥49,500</span></td></tr>
           <tr><td>10回券</td><td class="num">¥77,000<br><span class="note">通常 ¥99,000</span></td></tr>
-          <tr><th scope="row" rowspan="2">全身骨格矯正+パーフェクト小顔矯正</th><td>5回券</td><td class="num">¥66,000<br><span class="note">通常 ¥77,000</span></td></tr>
+          <tr class="price-table__group"><th scope="colgroup" colspan="2">全身骨格矯正+パーフェクト小顔矯正</th></tr>
+          <tr><td>5回券</td><td class="num">¥66,000<br><span class="note">通常 ¥77,000</span></td></tr>
           <tr><td>10回券</td><td class="num">¥110,000<br><span class="note">通常 ¥154,000</span></td></tr>
         </tbody>
       </table>
@@ -134,9 +138,9 @@
         <img src="assets/images/running.webp" alt="屋外の芝生で、参加者にランニングフォームを指導している様子" loading="lazy">
         <figcaption>ランニングセミナーの様子</figcaption>
       </figure>
-      <p>骨格を整えるための、フォーム重視のランニングです。サロンの施術で整えた姿勢を、走りながら自分の体に身につけていく。施術とランニングを行き来しながら、「整える」と「身につける」を並行して進めます。BI.BONE主催のセミナーです。</p>
+      <p>骨格を整えるための、フォーム重視のランニングです。サロンの施術で整えた姿勢を、走りながら自分の体に身につけていく。施術とランニングを行き来しながら、「整える」と「身につける」を並行して進めます。<span class="nowrap">BI.BONE</span>主催のセミナーです。</p>
       <table class="data-table">
-        <caption>ランニングセミナー</caption>
+        <caption class="visually-hidden">ランニングセミナー</caption>
         <tbody>
           <tr><th scope="row">参加費</th><td>¥3,300(税込)</td></tr>
           <tr><th scope="row">開催日・場所</th><td>不定期。決まり次第、公式LINEでお知らせします。</td></tr>
@@ -151,14 +155,14 @@
         <h2 class="section-heading__title">営業時間</h2>
       </div>
       <table class="data-table">
-        <caption>営業時間</caption>
+        <caption class="visually-hidden">営業時間</caption>
         <tbody>
           <tr><th scope="row">土・日</th><td>9:00〜21:00</td></tr>
           <tr><th scope="row">平日(月〜金)</th><td>19:00〜22:00</td></tr>
         </tbody>
       </table>
       <p class="cta cta--pair"><a href="https://calendar.app.google/B5n1PvJen4uYcSFs9" class="btn btn--primary" target="_blank" rel="noopener noreferrer">Googleで予約する</a> <a href="https://line.me/R/ti/p/@wzn3299d" class="btn btn--outline" target="_blank" rel="noopener noreferrer">LINEで相談する</a></p>
-      <p class="note" style="text-align:center">BI.BONEは、女性専用・完全予約制のサロンです。<br>ご予約は、Googleの予約ページから空き状況を見てお取りいただけます。<br>ご質問やご相談は、公式LINE(ID:@wzn3299d)からどうぞ。</p>
+      <p class="note" style="text-align:center"><span class="nowrap">BI.BONE</span>は、女性専用・完全予約制のサロンです。<br>ご予約は、Googleの予約ページから空き状況を見てお取りいただけます。<br>ご質問やご相談は、公式LINE(ID:@wzn3299d)からどうぞ。</p>
     </div>
   </section>
 </main>
@@ -169,7 +173,7 @@
     <p class="site-footer__tagline">骨格から、整える。</p>
     <!-- 【要確認:SOLE.サイトのURL(ドメイン確定後にリンクにする)】 -->
     <p class="site-footer__sister">姉妹ブランド:特化型リフレクソロジーラボ SOLE.</p>
-    <p class="site-footer__copy">&copy; 2026 BI.BONE</p>
+    <p class="site-footer__copy">&copy; 2026 <span class="nowrap">BI.BONE</span></p>
   </div>
 </footer>
 
