@@ -124,3 +124,21 @@
   font-size: 0.95rem;
   margin-bottom: var(--space-xs);
 }
+
+/* ヒーロー:業種と場所のラベル、実績の1行 */
+.hero__label {
+  font-size: 0.85rem;
+  letter-spacing: 0.12em;
+  color: var(--color-point);
+  margin-bottom: var(--space-xs);
+}
+.hero__proof {
+  font-size: 0.85rem;
+  letter-spacing: 0.06em;
+  color: var(--color-muted);
+  margin-bottom: 0;
+}
+.worries__note {
+  margin-top: calc(-1 * var(--space-sm));
+  margin-bottom: var(--space-md);
+}
