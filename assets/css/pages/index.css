@@ -142,3 +142,13 @@
   margin-top: calc(-1 * var(--space-sm));
   margin-bottom: var(--space-md);
 }
+
+/* 解説図の左右のラベル(画像の中には文字を入れない) */
+.worry__labels {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--color-ink);
+  margin-top: 0.4em;
+}
