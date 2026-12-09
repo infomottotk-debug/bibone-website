@@ -152,3 +152,19 @@
   color: var(--color-ink);
   margin-top: 0.4em;
 }
+
+/* 「見るべきは、骨格。」をカードで最も目立つ要素に(悩みの見出しより一段大きく) */
+.worry__answer {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #2F5D4A;
+  line-height: 1.5;
+}
+.worries__note {
+  margin-top: var(--space-md);
+  margin-bottom: 0;
+}
+.page-note {
+  margin-top: var(--space-md);
+  margin-bottom: 0;
+}
