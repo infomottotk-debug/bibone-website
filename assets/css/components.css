@@ -436,3 +436,15 @@ section + section { border-top: 1px solid var(--color-bg-raised); }
   font-family: var(--font-jp-heading);
   border-bottom: 1px solid var(--color-ink);
 }
+
+/* 電話番号(スマホではタップで発信) */
+.tel-link {
+  color: var(--color-accent);
+  border-bottom: 1px solid var(--color-sub);
+  white-space: nowrap;
+}
+/* サロン情報の表は、項目名(住所・電話番号など)を折り返さない */
+#access .data-table th,
+#access-info .data-table th {
+  white-space: nowrap;
+}
