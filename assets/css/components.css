@@ -344,13 +344,14 @@ section + section { border-top: 1px solid var(--color-bg-raised); }
 .section-heading__label {
   color: var(--color-point);
 }
+/* アクセントの緑は予約導線(.btn--primary・.header-reserve)専用。アウトラインボタンは墨色 */
 .btn--outline {
-  border-color: var(--color-accent);
-  color: var(--color-accent);
+  border-color: var(--color-ink);
+  color: var(--color-ink);
 }
 .btn--outline:hover {
-  background-color: var(--color-accent);
-  border-color: var(--color-accent);
+  background-color: var(--color-ink);
+  border-color: var(--color-ink);
   color: var(--color-bg);
 }
 
@@ -437,9 +438,9 @@ section + section { border-top: 1px solid var(--color-bg-raised); }
   border-bottom: 1px solid var(--color-ink);
 }
 
-/* 電話番号(スマホではタップで発信) */
+/* 電話番号(スマホではタップで発信)。予約導線ではないので緑は使わない */
 .tel-link {
-  color: var(--color-accent);
+  color: var(--color-ink);
   border-bottom: 1px solid var(--color-sub);
   white-space: nowrap;
 }
