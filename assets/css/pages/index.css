@@ -193,3 +193,12 @@
   accent-color: var(--color-ink); /* 緑は予約ボタン専用 */
   cursor: pointer;
 }
+
+/* 施術の流れ(#flow):写真4枚。スマホ1列・PC2列(間隔は .ba-list と同じ) */
+.flow-list {
+  display: grid;
+  gap: var(--space-sm);
+}
+@media (min-width: 768px) {
+  .flow-list { grid-template-columns: repeat(2, 1fr); }
+}

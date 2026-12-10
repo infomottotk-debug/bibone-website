@@ -12,6 +12,15 @@
   margin: var(--space-xs) 0 0;
 }
 
+/* コースの写真:スマホ1列・PC3列(間隔は .ba-list と同じ) */
+.course-photos {
+  display: grid;
+  gap: var(--space-sm);
+}
+@media (min-width: 768px) {
+  .course-photos { grid-template-columns: repeat(3, 1fr); }
+}
+
 /* ランニングセミナー */
 .running__lead {
   font-family: var(--font-jp-heading);
