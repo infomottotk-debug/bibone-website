@@ -38,7 +38,7 @@
 .worry__answer {
   font-family: var(--font-jp-heading);
   font-weight: 700;
-  color: var(--color-accent);
+  color: var(--color-ink);
   margin-bottom: var(--space-sm);
 }
 .worry__why,
@@ -93,7 +93,7 @@
   font-size: 1.15rem;
 }
 
-/* C案:ファーストビューは淡い緑の面、悩みカードは上に緑の線 */
+/* C案:ファーストビューは淡い緑の面、悩みカードは上に真鍮の線(緑は予約ボタン専用) */
 .hero {
   background-color: var(--color-bg-raised);
 }
@@ -101,7 +101,7 @@
   letter-spacing: 0.12em;
 }
 .worry {
-  border-top: 3px solid var(--color-accent);
+  border-top: 3px solid var(--color-point);
 }
 
 /* 悩みカードのイラスト(どこを見るかの図) */
@@ -157,7 +157,7 @@
 .worry__answer {
   font-size: 1.35rem;
   font-weight: 700;
-  color: #2F5D4A;
+  color: var(--color-ink);
   line-height: 1.5;
 }
 .worries__note {
@@ -167,4 +167,29 @@
 .page-note {
   margin-top: var(--space-md);
   margin-bottom: 0;
+}
+
+/* セルフチェック(#check):.prose の段落と同じリズムで、チェックボックスを1行目にそろえる */
+.checklist {
+  margin: 0 0 1.2em;
+  border-top: 1px solid var(--color-sub);
+}
+.checklist li {
+  border-bottom: 1px solid var(--color-sub);
+}
+.checklist label {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75em;
+  padding: 0.7em 0.25em;
+  line-height: 1.7;
+  cursor: pointer;
+}
+.checklist input[type="checkbox"] {
+  flex-shrink: 0;
+  width: 1.1em;
+  height: 1.1em;
+  margin: 0.3em 0 0; /* (行の高さ 1.7em − 1.1em) ÷ 2 で、1行目の中央に置く */
+  accent-color: var(--color-ink); /* 緑は予約ボタン専用 */
+  cursor: pointer;
 }
