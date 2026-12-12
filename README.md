@@ -36,3 +36,5 @@
 
 ## 表示の切り替え
 - 回数券(menu.html):非表示にするときは `<section id="tickets">` を `<section id="tickets" hidden>` にする。戻すときは `hidden` を消す
+
+<!-- 2026-12-12: Pages deployment for b7dd30e failed (Deployment failed, try again later). This commit re-triggers the deployment. -->
