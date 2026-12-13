@@ -202,3 +202,14 @@
 @media (min-width: 768px) {
   .flow-list { grid-template-columns: repeat(2, 1fr); }
 }
+
+/* ページの大見出し(h1):業種・場所のラベルとロゴを1つの見出しにまとめる。見た目は従来の2行のまま */
+.hero__heading {
+  font-weight: inherit;
+  line-height: inherit;
+  margin: 0;
+}
+.hero__heading > .hero__label,
+.hero__heading > .hero__logo {
+  display: block;
+}
