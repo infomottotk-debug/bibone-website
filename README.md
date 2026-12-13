@@ -2,9 +2,8 @@
 
 美容整体サロン BI.BONE(美骨/びぼね)の公式サイト。
 
-**現在は骨組みの段階です。公開していません。**
-- 公開先:GitHub Pages、独自ドメイン `bibone.motto.tokyo.jp`(`CNAME` ファイル)。DNSの設定が済むまでは表示されません
-- 全ページに `noindex, nofollow` を入れています。公開するときに外します
+- 公開先:GitHub Pages、独自ドメイン `bibone.motto.tokyo.jp`(`CNAME` ファイル)。2026-12-11から検索エンジンにも公開(noindexなし)
+- 検索エンジン向け:`sitemap.xml`・`robots.txt`、各ページの `canonical`、トップの店舗情報(構造化データ `application/ld+json`)。ページを足す・住所や営業時間を変えるときは、これらも直す
 
 ## 最初に読むもの
 このリポジトリは公開です。店の内部情報(MASTER・DECISIONS・NG表現リスト)は、非公開リポジトリ `bibone-ops-` の `source/` にあります。
@@ -25,7 +24,7 @@
 
 - 静的HTML/CSS。ビルド環境は使わない。ヘッダー・フッターは各HTMLに直接書いている(変更するときは全ページを直す)
 - 姉妹ブランド SOLE.(sole-website)と同じ構成。`base.css` と `main.js` は流用
-- 配色・フォントは未定。`assets/css/variables.css` に仮の無彩色を置いている。決まったら、このファイルだけ差し替える
+- 配色・フォントは `assets/css/variables.css`(C案「森と真鍮」)
 
 ## 【要確認】
 未定の箇所は、黄色い背景の `【要確認:…】` で示しています。
@@ -37,4 +36,12 @@
 ## 表示の切り替え
 - 回数券(menu.html):非表示にするときは `<section id="tickets">` を `<section id="tickets" hidden>` にする。戻すときは `hidden` を消す
 
-<!-- 2026-12-12: Pages deployment for b7dd30e failed (Deployment failed, try again later). This commit re-triggers the deployment. -->
+## HTMLにメモを書かない
+HTMLのコメント(`<!-- -->`)は、ブラウザの「ページのソースを表示」で誰でも読めます。文章の方針・NG表現・経歴の扱いなどのメモは、HTMLではなく非公開リポジトリ `bibone-ops-` に書くこと。
+
+## 未定の項目
+- 姉妹ブランド SOLE. のURL(ドメインが決まったらフッターをリンクにする)
+- アクセスページの入口写真(準備ができたら追加)
+
+## 運用ルール
+- 徒歩分数は、実際に歩いて測った時間を入れる(概算は使わない)

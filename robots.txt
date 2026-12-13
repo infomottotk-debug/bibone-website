@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bibone.motto.tokyo.jp/sitemap.xml
