@@ -213,3 +213,9 @@
 .hero__heading > .hero__logo {
   display: block;
 }
+
+/* 「こんな悩みに」の締めの文 */
+.worries__close {
+  max-width: 40em;
+  margin: var(--space-md) auto 0;
+}
